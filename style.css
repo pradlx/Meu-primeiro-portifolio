@@ -1,0 +1,116 @@
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: 35px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+main {
+    max-width: 800px;
+    margin: auto;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* TÍTULOS */
+
+h2 {
+    color: blue;
+    font-size: 26px;
+}
+
+/* IMAGENS */
+
+figure {
+    margin: 20px 0;
+}
+
+img {
+    width: 150px;
+    height: auto;
+}
+
+figcaption {
+    font-size: 14px;
+}
+
+/* TABELA */
+
+table {
+    background-color: gray;
+    color: white;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid white;
+    padding: 10px;
+    text-align: left;
+}
+
+caption {
+    color: black;
+    margin-bottom: 10px;
+}
+
+/* FORMULÁRIO */
+
+form {
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.campo {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    text-align: center;
+    margin-top: 25px;
+}
+
